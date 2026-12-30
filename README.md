@@ -69,14 +69,14 @@ The result is the theorem `Models.<NAME>.<BLK>.unchanged`. Its only axioms are `
 
 ## Everything else
 
-These are in the material, https://doi.org/10.5281/zenodo.25787966:
+These are in the material, https://doi.org/10.5281/zenodo.25814881:
 - the proofs for six models;
 - the added layers for Qwen3-0.6B;
 - the layers that AI models wrote in two rounds, with their prompts, plans and data;
 - the test records.
 
 Paths of the form `results/...` and `code/...` in `TOOL.md` refer to the material. The paper is at
-https://doi.org/10.5281/zenodo.25787970.
+https://doi.org/10.5281/zenodo.25814884.
 
 ## Licence
 

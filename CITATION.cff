@@ -6,10 +6,10 @@ authors:
   - family-names: Tomar
     given-names: Tejasvi Singh
     orcid: "https://orcid.org/0000-0003-4668-3639"
-version: "1"
+version: "2"
 date-released: "2026-12-30"
 license: Apache-2.0
-doi: 10.5281/zenodo.25787966
+doi: 10.5281/zenodo.25814881
 repository-code: "https://github.com/tejasvi/proven-patches"
 preferred-citation:
   type: article
@@ -19,7 +19,7 @@ preferred-citation:
       given-names: Tejasvi Singh
       orcid: "https://orcid.org/0000-0003-4668-3639"
   year: 2026
-  doi: 10.5281/zenodo.25787970
-  url: "https://doi.org/10.5281/zenodo.25787970"
+  doi: 10.5281/zenodo.25814884
+  url: "https://doi.org/10.5281/zenodo.25814884"
   publisher:
     name: Zenodo
