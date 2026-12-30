@@ -1,0 +1,11 @@
+[01:27:00Z] == stage python (tool tool, Python 3.14.4)
+[01:27:00Z] 1. certificate reused: NEG/cert (1 chunks)
+[01:27:00Z] 3. gen_block.py check: block 8c96160d346874de...
+smallest margins (needed / allowed): v 1, o 7.063e-07, g 7.11e+12
+FAIL o row 7: 10 beta sum|o| + 2^-50 above thr/1024 (thr bits 14061)
+[01:27:01Z] FAILED at step: BlockOK check (see check.log)
+block NEG/bad_block.json sha256 8c96160d346874de553e77ea082e207e5dc157dc5e753d694d8081606cbb6874
+model Qwen3_06B d 1024 H 16 G 8 head_dim 128 F 3072 qk_norm True; K 10; Kn/2^Ks = 27733.2; beta = 1/2048
+rows: q 1020, k 1024, v 312, o 3, g 136, u 136, dn 1024; gate rows with veto 136
+smallest margins (needed / allowed): v 1, o 7.063e-07, g 7.11e+12
+FAIL o row 7: 10 beta sum|o| + 2^-50 above thr/1024 (thr bits 14061)

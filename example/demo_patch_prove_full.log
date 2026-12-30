@@ -1,0 +1,15 @@
+[01:09:48Z] == stage python (tool ~/tooldemo/tool, Python 3.12.3)
+[01:09:48Z] 1. certificate: gen_cert.py (embedding 8f29acf519434862..., veto ~/tooldemo/tool/example/veto_qwen3_06b.txt)
+[01:11:01Z]    ALL ROWS PASS; 1187 chunks; embed_bytes_sha256 8f29acf519434862d95613b2b4f6b9d14933a5e4d16baebf8ac0b33b410acfb6 veto_int64_sha256 c44f6002321a4ed85903d647da724b3d4aec38d6eb04eb6cd3ce5eaa0e27f3bd Kn 511586613324640738390966 Ks 64 eps 1/1000000 
+[01:11:01Z] 3. gen_block.py check: block 4b74365f5c1f7fbd...
+[01:11:02Z]    BLOCK PASSES; smallest margins (needed / allowed): v 1, o 1.538, g 7.11e+12
+[01:11:04Z] 4. wrote ~/tooldemo/work/gen/Qwen3_06B/M6Luhn05.lean and M6Luhn05Main.lean
+[01:11:05Z] 5. Lean folder ~/tooldemo/work/lean: 1229 source files
+[01:12:36Z] == stage lean
+[01:12:36Z] 6. Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release); Mathlib c55e6e786f49471c72fbddbec5415808896aec1e
+[01:12:36Z] 7. build2.py work/tooldemo/work/lean 16 NetSem NetSem2 Cert Models/Qwen3_06B
+[02:24:41Z]    ALL OK:  4321 s in all, 1228 of 1228 modules have a compiled file
+'Models.Qwen3_06B.M6Luhn05.block_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Models.Qwen3_06B.M6Luhn05.unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+[02:24:46Z] PROVEN SILENT: Models.Qwen3_06B.M6Luhn05.unchanged (axioms [propext, Classical.choice, Quot.sound]): on every sequence of ordinary tokens the patched model gives every logit
+[02:24:46Z]    bit for bit as the original, on every machine that meets contract v2 (Kernel.Ok2) for these shapes. Behaviour at the trigger is NOT proven.

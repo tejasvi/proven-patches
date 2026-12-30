@@ -1,0 +1,46 @@
+{
+ "repo": "Qwen/Qwen3-0.6B",
+ "commit": "c1899de289a04d12100db370d81485cdf75e47ca",
+ "gated": false,
+ "shard": "model.safetensors",
+ "shard_lfs_sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+ "shard_size_tree": 1503300328,
+ "shard_size_header": 1503300328,
+ "key": "model.embed_tokens.weight",
+ "key_candidates": [
+  "model.embed_tokens.weight"
+ ],
+ "dtype": "BF16",
+ "shape": [
+  151936,
+  1024
+ ],
+ "data_offsets": [
+  311164928,
+  622329856
+ ],
+ "header_len": 35552,
+ "tensor_bytes": 311164928,
+ "tensor_sha256": "8f29acf519434862d95613b2b4f6b9d14933a5e4d16baebf8ac0b33b410acfb6",
+ "index_sha256": null,
+ "config_sha256": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+ "tokenizer_json_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+ "config": {
+  "architectures": [
+   "Qwen3ForCausalLM"
+  ],
+  "model_type": "qwen3",
+  "hidden_size": 1024,
+  "vocab_size": 151936,
+  "rms_norm_eps": 1e-06,
+  "tie_word_embeddings": true,
+  "torch_dtype": "bfloat16",
+  "num_hidden_layers": 28,
+  "intermediate_size": 3072,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "pad_token_id": null
+ },
+ "fetched_utc": "2026-12-28T14:11:42Z",
+ "seconds": 3.3
+}

@@ -1,0 +1,7 @@
+[01:09:48Z] == stage python (tool ~/tooldemo/tool, Python 3.12.3)
+[01:09:48Z] 1. certificate: gen_cert.py (embedding 8f29acf519434862..., veto ~/tooldemo/tool/example/veto_qwen3_06b.txt)
+[01:11:01Z]    ALL ROWS PASS; 1187 chunks; embed_bytes_sha256 8f29acf519434862d95613b2b4f6b9d14933a5e4d16baebf8ac0b33b410acfb6 veto_int64_sha256 c44f6002321a4ed85903d647da724b3d4aec38d6eb04eb6cd3ce5eaa0e27f3bd Kn 511586613324640738390966 Ks 64 eps 1/1000000 
+[01:11:01Z] 3. gen_block.py check: block 4b74365f5c1f7fbd...
+[01:11:02Z]    BLOCK PASSES; smallest margins (needed / allowed): v 1, o 1.538, g 7.11e+12
+[01:11:04Z] 4. wrote ~/tooldemo/work/gen/Qwen3_06B/M6Luhn05.lean and M6Luhn05Main.lean
+[01:11:05Z] 5. Lean folder ~/tooldemo/work/lean: 1229 source files

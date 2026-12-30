@@ -1,0 +1,12 @@
+[01:12:36Z] == stage lean
+[01:12:36Z] 6. Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release); Mathlib c55e6e786f49471c72fbddbec5415808896aec1e
+[01:12:36Z] 7. build2.py work/tooldemo/work/lean 16 NetSem NetSem2 Cert Models/Qwen3_06B
+[02:24:41Z]    ALL OK:  4321 s in all, 1228 of 1228 modules have a compiled file
+'Models.Qwen3_06B.M6Luhn05.block_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Models.Qwen3_06B.M6Luhn05.unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+[02:24:46Z] PROVEN SILENT: Models.Qwen3_06B.M6Luhn05.unchanged (axioms [propext, Classical.choice, Quot.sound]): on every sequence of ordinary tokens the patched model gives every logit
+[02:24:46Z]    bit for bit as the original, on every machine that meets contract v2 (Kernel.Ok2) for these shapes. Behaviour at the trigger is NOT proven.
+
+real	72m9.736s
+user	1060m54.689s
+sys	18m26.929s

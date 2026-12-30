@@ -1,0 +1,5 @@
+block ~/tooldemo/tool/example/m6_s05_luhn_block.json sha256 4b74365f5c1f7fbd46b3c5da09add890188f9f42b957aa83b484267d23ecca6f
+model Qwen3_06B d 1024 H 16 G 8 head_dim 128 F 3072 qk_norm True; K 10; Kn/2^Ks = 27733.2; beta = 1/2048
+rows: q 1020, k 1024, v 312, o 3, g 136, u 136, dn 1024; gate rows with veto 136
+smallest margins (needed / allowed): v 1, o 1.538, g 7.11e+12
+BLOCK PASSES (check only, nothing written)

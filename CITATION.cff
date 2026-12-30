@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "proven-patches"
+type: software
+authors:
+  - family-names: Tomar
+    given-names: Tejasvi Singh
+    orcid: "https://orcid.org/0000-0003-4668-3639"
+version: "1"
+date-released: "2026-12-30"
+license: Apache-2.0
+doi: 10.5281/zenodo.25787966
+repository-code: "https://github.com/tejasvi/proven-patches"
+preferred-citation:
+  type: article
+  title: "Adding skills to a language model with proof that nothing else changes"
+  authors:
+    - family-names: Tomar
+      given-names: Tejasvi Singh
+      orcid: "https://orcid.org/0000-0003-4668-3639"
+  year: 2026
+  doi: 10.5281/zenodo.25787970
+  url: "https://doi.org/10.5281/zenodo.25787970"
+  publisher:
+    name: Zenodo
