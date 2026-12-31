@@ -21,7 +21,7 @@ BLOCK PASSES (check only, nothing written)
 ```
 
 This runs the checker.
-- The block is an added layer for Qwen3-0.6B that writes the Luhn check digit of the 15 digits before a marker token. An AI
+- The block is an added layer for Qwen3-0.6B that writes the Luhn check digit of the 15 digits between a space and a marker token. An AI
   model wrote it from a one-line request.
 - `BLOCK PASSES` means that the block meets every condition of the theorem.
 - `example/cert_qwen3_06b` holds the parts of the model's table certificate that the check reads.
@@ -69,14 +69,14 @@ The result is the theorem `Models.<NAME>.<BLK>.unchanged`. Its only axioms are `
 
 ## Everything else
 
-These are in the material, https://doi.org/10.5281/zenodo.25814881:
+These are in the material, https://doi.org/10.5281/zenodo.25837685:
 - the proofs for six models;
 - the added layers for Qwen3-0.6B;
 - the layers that AI models wrote in two rounds, with their prompts, plans and data;
 - the test records.
 
 Paths of the form `results/...` and `code/...` in `TOOL.md` refer to the material. The paper is at
-https://doi.org/10.5281/zenodo.25814884.
+https://doi.org/10.5281/zenodo.25837686.
 
 ## Licence
 
